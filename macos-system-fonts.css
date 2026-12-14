@@ -1,0 +1,19 @@
+/* macOS system font configuration (no web fonts, works offline) */
+body, h1, h2, h3, h4, h5, h6, table, ul, ol, li, p, blockquote {
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN',
+        'PingFang SC', 'PingFang TC', 'Apple SD Gothic Neo', 'Apple Color Emoji', sans-serif;
+}
+
+code, pre, kbd, samp, tt, .hljs {
+    font-family: 'SF Mono', Menlo, Monaco, 'Hiragino Sans', 'PingFang SC', 'Apple SD Gothic Neo',
+        'Apple Color Emoji', monospace;
+}
+
+pre *, code * {
+    font-family: inherit;
+}
+
+:lang(ja) { font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Apple Color Emoji', sans-serif; }
+:lang(zh-CN), :lang(zh-Hans) { font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Apple Color Emoji', sans-serif; }
+:lang(zh-TW), :lang(zh-Hant), :lang(zh-HK) { font-family: -apple-system, BlinkMacSystemFont, 'PingFang TC', 'Apple Color Emoji', sans-serif; }
+:lang(ko) { font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Apple Color Emoji', sans-serif; }
